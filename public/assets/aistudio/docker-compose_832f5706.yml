@@ -1,0 +1,10 @@
+services:
+  bolregister:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DB_PATH=/data/bolregister.db
+    volumes:
+      - ./data:/data
+    restart: unless-stopped

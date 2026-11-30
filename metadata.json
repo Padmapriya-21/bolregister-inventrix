@@ -1,0 +1,6 @@
+{
+  "name": "BolRegister",
+  "description": "Voice-first home visit documentation application for ASHA and ANM health workers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
